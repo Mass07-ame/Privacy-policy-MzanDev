@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | PinInsight</title>
+  <style>
+    :root {
+      --bg: #f7f8fc;
+      --card: #ffffff;
+      --text: #1f2430;
+      --muted: #5f6675;
+      --line: #e7eaf1;
+      --accent: #e60023;
+      --accent-dark: #c7001e;
+      --shadow: 0 14px 40px rgba(20, 27, 45, 0.08);
+      --radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .container {
+      width: min(980px, calc(100% - 32px));
+      margin: 36px auto 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #ff3355, #e60023);
+      color: #fff;
+      border-radius: 28px;
+      padding: 42px 30px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: 40px;
+      line-height: 1.15;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 760px;
+      font-size: 16px;
+      color: rgba(255,255,255,0.92);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .meta span {
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .toc,
+    .content {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .toc {
+      position: sticky;
+      top: 20px;
+      padding: 20px;
+    }
+
+    .toc h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+    }
+
+    .toc a {
+      display: block;
+      text-decoration: none;
+      color: var(--muted);
+      padding: 8px 0;
+      font-size: 14px;
+    }
+
+    .toc a:hover {
+      color: var(--accent);
+    }
+
+    .content {
+      padding: 28px;
+    }
+
+    .notice {
+      background: #fff7f8;
+      border: 1px solid #ffd6dd;
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+      color: #5c2430;
+    }
+
+    section {
+      padding: 6px 0 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      font-size: 24px;
+      margin: 0 0 10px;
+      color: var(--text);
+    }
+
+    h3 {
+      font-size: 18px;
+      margin: 20px 0 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: #333a48;
+    }
+
+    ul {
+      margin: 0 0 14px 20px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: #333a48;
+    }
+
+    .card {
+      background: #fafbff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin: 14px 0;
+    }
+
+    .small {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent-dark);
+    }
+
+    .footer {
+      margin-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 860px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .toc {
+        position: static;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .content {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>Privacy Policy</h1>
+      <p>
+        This Privacy Policy explains how PinInsight, operated by Your Company Name,
+        collects, uses, stores, and protects information when you use our browser extension,
+        website, and related services.
+      </p>
+      <div class="meta">
+        <span>Effective Date: January 1, 2026</span>
+        <span>Last Updated: January 1, 2026</span>
+        <span>Product: PinInsight Extension</span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav class="toc" aria-label="Table of contents">
+        <h2>Contents</h2>
+        <a href="#intro">1. Introduction</a>
+        <a href="#who-we-are">2. Who We Are</a>
+        <a href="#information-we-collect">3. Information We Collect</a>
+        <a href="#how-we-collect">4. How We Collect Information</a>
+        <a href="#how-we-use">5. How We Use Information</a>
+        <a href="#legal-bases">6. Legal Bases</a>
+        <a href="#pinterest">7. Pinterest Account Connection</a>
+        <a href="#sharing">8. Sharing of Information</a>
+        <a href="#storage">9. Storage and Retention</a>
+        <a href="#security">10. Data Security</a>
+        <a href="#international">11. International Data Transfers</a>
+        <a href="#rights">12. Your Rights and Choices</a>
+        <a href="#cookies">13. Cookies and Local Storage</a>
+        <a href="#children">14. Children’s Privacy</a>
+        <a href="#third-party">15. Third-Party Links and Services</a>
+        <a href="#changes">16. Changes to This Policy</a>
+        <a href="#contact">17. Contact Us</a>
+      </nav>
+
+      <main class="content">
+        <div class="notice">
+          <strong>Important:</strong> This page is a strong starting template, but you should
+          review it and adapt it to your actual product behavior before publishing it.
+          If your extension collects account data, analytics, or login information,
+          the final version should match your real data flows exactly.
+        </div>
+
+        <section id="intro">
+          <h2>1. Introduction</h2>
+          <p>
+            We value your privacy and are committed to being transparent about how we handle your information.
+            This Privacy Policy applies to the PinInsight browser extension, our website, and any related services,
+            features, content, or tools we provide.
+          </p>
+          <p>
+            By using PinInsight, you agree to the collection and use of information as described in this Privacy Policy.
+            If you do not agree with this Policy, please do not use our services.
+          </p>
+        </section>
+
+        <section id="who-we-are">
+          <h2>2. Who We Are</h2>
+          <p>
+            PinInsight is operated by <strong>Your Company Name</strong>.
+          </p>
+          <div class="card">
+            <p><strong>Company Name:</strong> Your Company Name</p>
+            <p><strong>Website:</strong> <a href="https://mass07-ame.github.io/Mzandev/">https://mass07-ame.github.io/Mzandev/</a></p>
+            <p><strong>Email:</strong> <a href="amezzaneyasyn1998@gmail.com">amezzaneyasyn1998@gmail.com</a></p>
+            <p><strong>Business Address:</strong> Your business address here</p>
+          </div>
+        </section>
+
+        <section id="information-we-collect">
+          <h2>3. Information We Collect</h2>
+
+          <h3>3.1 Information you provide directly</h3>
+          <ul>
+            <li>Your name, email address, or account details if you contact us or create an account.</li>
+            <li>Keywords, preferences, watchlists, or settings you choose to save in the extension.</li>
+            <li>Any messages, support requests, or feedback you send to us.</li>
+          </ul>
+
+          <h3>3.2 Information collected automatically</h3>
+          <ul>
+            <li>Basic technical information such as browser type, extension version, device type, and language preferences.</li>
+            <li>Usage data, such as which features are used, error logs, and feature interaction events.</li>
+            <li>Local extension settings and stored preferences.</li>
+          </ul>
+
+          <h3>3.3 Pinterest-related data</h3>
+          <p>
+            If you connect your Pinterest Business account, we may receive information made available through authorized Pinterest APIs,
+            such as account-level data, Pin-related analytics, and related metadata, strictly in accordance with the permissions you grant
+            and applicable platform rules.
+          </p>
+
+          <h3>3.4 Payment information</h3>
+          <p>
+            If we offer paid plans, payments may be processed by a third-party payment provider.
+            We do not store full payment card numbers on our own servers unless clearly stated otherwise.
+          </p>
+        </section>
+
+        <section id="how-we-collect">
+          <h2>4. How We Collect Information</h2>
+          <ul>
+            <li>When you install or use the extension.</li>
+            <li>When you connect a Pinterest account.</li>
+            <li>When you enter keywords, save preferences, or use analytics features.</li>
+            <li>When you visit our website or contact us.</li>
+            <li>Through cookies, browser storage, or similar technologies where applicable.</li>
+          </ul>
+        </section>
+
+        <section id="how-we-use">
+          <h2>5. How We Use Information</h2>
+          <p>We use information to operate, maintain, and improve PinInsight, including to:</p>
+          <ul>
+            <li>Provide extension features and display analytics or keyword comparison results.</li>
+            <li>Authenticate users and maintain account connections.</li>
+            <li>Save user settings, preferences, and watchlists.</li>
+            <li>Improve usability, performance, and reliability.</li>
+            <li>Monitor errors, debug problems, and prevent abuse.</li>
+            <li>Communicate with you about support requests, updates, or service notices.</li>
+            <li>Comply with legal obligations and enforce our terms.</li>
+          </ul>
+        </section>
+
+        <section id="legal-bases">
+          <h2>6. Legal Bases for Processing</h2>
+          <p class="small">
+            This section is especially relevant if you are subject to laws such as the GDPR.
+          </p>
+          <p>Depending on your location, we may process personal data based on one or more of the following legal bases:</p>
+          <ul>
+            <li><strong>Consent:</strong> when you give us permission to process certain data.</li>
+            <li><strong>Contract:</strong> when processing is necessary to provide the service you requested.</li>
+            <li><strong>Legitimate Interests:</strong> when processing is reasonably necessary for product improvement, security, and support, provided those interests are not overridden by your rights.</li>
+            <li><strong>Legal Obligation:</strong> when we are required to comply with applicable law.</li>
+          </ul>
+        </section>
+
+        <section id="pinterest">
+          <h2>7. Pinterest Account Connection</h2>
+          <p>
+            If you choose to connect your Pinterest account, you authorize us to access certain Pinterest data through approved authentication methods.
+            We only access the data necessary to provide the features you choose to use.
+          </p>
+          <ul>
+            <li>We do not ask for more access than needed for the service.</li>
+            <li>We use Pinterest access tokens only to provide the requested product functionality.</li>
+            <li>We may store account identifiers and authentication tokens securely for session continuity and authorized requests.</li>
+            <li>You can disconnect your Pinterest account at any time, subject to any technical delay needed to complete removal.</li>
+          </ul>
+          <div class="card">
+            <p>
+              Your use of Pinterest through our service may also be subject to Pinterest’s own terms, policies, and developer platform rules.
+            </p>
+          </div>
+        </section>
+
+        <section id="sharing">
+          <h2>8. Sharing of Information</h2>
+          <p>We do not sell your personal information. We may share information only in the following limited situations:</p>
+          <ul>
+            <li><strong>Service Providers:</strong> with vendors that help us host, secure, analyze, or support the service.</li>
+            <li><strong>Legal Compliance:</strong> if required by law, legal process, or valid government request.</li>
+            <li><strong>Protection of Rights:</strong> when necessary to investigate fraud, abuse, security incidents, or enforce our terms.</li>
+            <li><strong>Business Transfers:</strong> if our business is involved in a merger, acquisition, financing, or asset sale.</li>
+            <li><strong>With Your Direction:</strong> where you request or authorize specific sharing.</li>
+          </ul>
+        </section>
+
+        <section id="storage">
+          <h2>9. Storage and Retention</h2>
+          <p>
+            We retain personal information only for as long as reasonably necessary to provide the service,
+            fulfill the purposes described in this Policy, comply with legal obligations, resolve disputes,
+            and enforce agreements.
+          </p>
+          <ul>
+            <li>Locally stored settings may remain in your browser until you remove the extension or clear extension storage.</li>
+            <li>Connected account data may be retained while your account remains active or connected.</li>
+            <li>Support messages and logs may be retained for internal recordkeeping, troubleshooting, and legal compliance.</li>
+          </ul>
+        </section>
+
+        <section id="security">
+          <h2>10. Data Security</h2>
+          <p>
+            We use reasonable administrative, technical, and organizational safeguards to protect information against unauthorized access,
+            loss, misuse, disclosure, alteration, or destruction.
+          </p>
+          <p>
+            However, no method of transmission over the internet or electronic storage is completely secure.
+            For that reason, we cannot guarantee absolute security.
+          </p>
+        </section>
+
+        <section id="international">
+          <h2>11. International Data Transfers</h2>
+          <p>
+            If you use our services from outside the country where our servers or service providers are located,
+            your information may be transferred to, stored in, or processed in other countries.
+          </p>
+          <p>
+            Where required by law, we will take appropriate steps to protect personal data transferred internationally.
+          </p>
+        </section>
+
+        <section id="rights">
+          <h2>12. Your Rights and Choices</h2>
+          <p>Depending on your jurisdiction, you may have rights such as:</p>
+          <ul>
+            <li>The right to access personal information we hold about you.</li>
+            <li>The right to correct inaccurate information.</li>
+            <li>The right to request deletion of your information.</li>
+            <li>The right to object to or restrict certain processing.</li>
+            <li>The right to withdraw consent where processing is based on consent.</li>
+            <li>The right to request a copy of certain data in a portable format.</li>
+          </ul>
+          <p>
+            To exercise these rights, please contact us using the contact details below.
+            We may need to verify your identity before processing your request.
+          </p>
+        </section>
+
+        <section id="cookies">
+          <h2>13. Cookies and Local Storage</h2>
+          <p>
+            Our website and extension may use cookies, local storage, browser storage, or similar technologies
+            to remember preferences, support login sessions, improve functionality, and analyze service usage.
+          </p>
+          <ul>
+            <li><strong>Essential technologies:</strong> needed for core functionality.</li>
+            <li><strong>Preference storage:</strong> used to remember settings such as selected mode, saved keywords, or UI choices.</li>
+            <li><strong>Analytics technologies:</strong> used to understand performance and improve the service, where applicable.</li>
+          </ul>
+          <p>
+            You can control cookies through your browser settings and extension storage through your browser or device controls,
+            though some features may not function properly if disabled.
+          </p>
+        </section>
+
+        <section id="children">
+          <h2>14. Children’s Privacy</h2>
+          <p>
+            Our services are not directed to children under 13, and we do not knowingly collect personal information from children under 13.
+            If you believe a child has provided personal information to us, please contact us so we can review and take appropriate action.
+          </p>
+        </section>
+
+        <section id="third-party">
+          <h2>15. Third-Party Links and Services</h2>
+          <p>
+            Our service may contain links to third-party websites, products, APIs, or services, including Pinterest and other external platforms.
+            We are not responsible for the privacy practices, content, or policies of those third parties.
+          </p>
+          <p>
+            We encourage you to review the privacy policies of any third-party services you use in connection with PinInsight.
+          </p>
+        </section>
+
+        <section id="changes">
+          <h2>16. Changes to This Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time.
+            If we make material changes, we will update the “Last Updated” date at the top of this page and may provide additional notice where appropriate.
+          </p>
+          <p>
+            Your continued use of the service after changes become effective means you accept the revised Privacy Policy.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2>17. Contact Us</h2>
+          <p>
+            If you have questions, concerns, or privacy-related requests, you can contact us at:
+          </p>
+          <div class="card">
+            <p><strong>Your Company Name</strong></p>
+            <p>Email: <a href="amezzaneyasyn1998@gmail.com">amezzaneyasyn1998@gmail.com</a></p>
+            <p>Website: <a href="https://mass07-ame.github.io/Mzandev/">https://mass07-ame.github.io/Mzandev/</a></p>
+            <p>Address: Your business address here</p>
+          </div>
+          <p class="small">
+            If you are subject to privacy laws that require a data protection contact or representative,
+            include those details here as well.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <div class="footer">
+      © 2026 Your Company Name. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
